@@ -15,6 +15,8 @@ Here is an (incomplete!) list of phones that HoRNDIS is known to work on:
 * Samsung Galaxy Note
 * Galaxy Nexus (GSM)
  * MiNCO v6 ROM; Franco.Kernel
+* Huawei
+ * S42HW
 
 And here is a list of known unsupported devices:
 * Some Samsung Galaxy S IIs (issue #5; likely solvable)
