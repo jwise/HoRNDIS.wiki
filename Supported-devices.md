@@ -18,6 +18,7 @@ Here is an (incomplete!) list of phones that HoRNDIS is known to work on:
 * Huawei
  * S42HW
 * Honor 7
+* LG Q8
 
 And here is a list of known unsupported devices:
 * Some Samsung Galaxy S IIs (issue #5; likely solvable)
